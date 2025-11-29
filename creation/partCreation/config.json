@@ -1,0 +1,5 @@
+{
+  "teamcenter_url": "https://dummy-teamcenter.com",
+  "browser": "chromium",
+  "defaultCsv": "input.csv"
+}
